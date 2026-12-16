@@ -11,3 +11,7 @@ table { width: 100%; border-collapse: collapse; }
 th, td { text-align: left; padding: .7rem; border-bottom: 1px solid #dbe3ea; }
 .New { background: #fff0c2; } .Contacted { background: #d6e9ff; } .Converted { background: #d3f2dc; }
 [role=alert] { color: #a3261b; }
+nav { display: flex; gap: .5rem; justify-content: center; padding: 1rem; }
+textarea { font: inherit; padding: .5rem; border: 1px solid #9aabb8; border-radius: 4px; }
+.bar { margin-bottom: .8rem; }
+.bar div { height: 14px; background: #2f6f8f; border-radius: 3px; margin-top: .3rem; }
