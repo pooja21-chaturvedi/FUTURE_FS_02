@@ -1,0 +1,13 @@
+body { margin: 0; font-family: 'Avenir Next', system-ui, sans-serif; background: #eef2f6; color: #172b3a; }
+main { max-width: 960px; margin: auto; padding: 1rem; }
+header, .row { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: 1rem; }
+header { justify-content: space-between; border-bottom: 3px solid #172b3a; }
+input, select, button { font: inherit; padding: .5rem .7rem; border: 1px solid #9aabb8; border-radius: 4px; }
+button { background: #172b3a; color: white; cursor: pointer; }
+button:disabled { opacity: .4; }
+.login { max-width: 320px; margin: 15vh auto; display: grid; gap: .7rem; padding: 1rem; }
+.table { overflow-x: auto; background: white; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .7rem; border-bottom: 1px solid #dbe3ea; }
+.New { background: #fff0c2; } .Contacted { background: #d6e9ff; } .Converted { background: #d3f2dc; }
+[role=alert] { color: #a3261b; }
