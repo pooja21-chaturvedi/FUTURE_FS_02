@@ -18,4 +18,4 @@ app.use((err, req, res, next) => {
   res.status(err.status || 500).json({ error: err.status ? 'Bad request' : 'Server error' });
 });
 
-app.listen(process.env.PORT || 5000, () => console.log('API running'));
+app.listen(process.env.PORT || 5001, err => { if (err) throw err; console.log("API running"); });
