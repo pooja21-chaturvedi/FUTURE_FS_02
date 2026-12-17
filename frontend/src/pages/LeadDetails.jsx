@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { api } from '../services/api';
 
+import EditLead from './EditLead';
 const when = d => new Date(d).toLocaleString();
 
 export default function LeadDetails({ id, onBack }) {
@@ -41,6 +42,7 @@ export default function LeadDetails({ id, onBack }) {
         <p>Message: {lead.message || 'None'}</p>
         <p>Created: {when(lead.created_at)}</p>
 
+        <EditLead lead={lead} onSaved={load} />
         <h2>Notes and follow-ups</h2>
         <form className="row" onSubmit={addNote}>
           <input name="note" placeholder="Write a note" required />
