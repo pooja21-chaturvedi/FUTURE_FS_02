@@ -103,3 +103,33 @@ Follow-up reminders, multiple user roles and CSV export.
 
 ## Author
 Pooja Chaturvedi ([GitHub](https://github.com/pooja21-chaturvedi))
+
+## API testing (Postman)
+
+**1-unauthorized**
+
+<img src="screenshots/postman/1-unauthorized.png" alt="1-unauthorized" width="700">
+
+**2-login**
+
+<img src="screenshots/postman/2-login.png" alt="2-login" width="700">
+
+**3-add-lead**
+
+<img src="screenshots/postman/3-add-lead.png" alt="3-add-lead" width="700">
+
+**4-add-note**
+
+<img src="screenshots/postman/4-add-note.png" alt="4-add-note" width="700">
+
+**5-update-status**
+
+<img src="screenshots/postman/5-update-status.png" alt="5-update-status" width="700">
+
+**6-list-leads**
+
+<img src="screenshots/postman/6-list-leads.png" alt="6-list-leads" width="700">
+
+**7-delete**
+
+<img src="screenshots/postman/7-delete.png" alt="7-delete" width="700">
