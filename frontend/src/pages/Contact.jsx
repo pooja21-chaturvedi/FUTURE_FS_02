@@ -29,7 +29,11 @@ export default function Contact() {
 
   return (
     <form className="login" onSubmit={submit}>
-      <h1>Contact us</h1>
+      <h1>Let’s build your idea</h1>
+      <p>We create websites and mobile apps, and help businesses with digital marketing.</p>
+      <h2>Why fill in this form?</h2>
+      <p>Tell us what you need and why. We will review your enquiry and contact you to discuss it.</p>
+      <h2>Contact us</h2>
       <input name="name" placeholder="Name" required maxLength="100" />
       <input name="email" type="email" placeholder="Email" required />
       <input name="phone" placeholder="Phone" maxLength="20" />
