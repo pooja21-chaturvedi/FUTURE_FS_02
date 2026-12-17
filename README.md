@@ -2,7 +2,9 @@
 
 A full-stack CRM that captures website enquiries and tracks each lead from first contact to conversion.
 
-**[Live app](https://future-fs-02-ten-rose.vercel.app)** | **[Contact form](https://future-fs-02-ten-rose.vercel.app/#contact)**
+**Customer link (contact form):** https://future-fs-02-ten-rose.vercel.app/#contact
+
+**Admin link (CRM dashboard, login required):** https://future-fs-02-ten-rose.vercel.app
 
 > The free backend server may take a while to respond to the first request.
 
